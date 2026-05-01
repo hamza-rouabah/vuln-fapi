@@ -1,0 +1,6 @@
+projectKey=Vulnerable-FastAPI-App
+serverUrl=http://localhost:9000
+serverVersion=26.4.0.121862
+dashboardUrl=http://localhost:9000/dashboard?id=Vulnerable-FastAPI-App
+ceTaskId=2716096c-50e9-4034-b809-2e3844eca475
+ceTaskUrl=http://localhost:9000/api/ce/task?id=2716096c-50e9-4034-b809-2e3844eca475
